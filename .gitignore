@@ -6,3 +6,9 @@ target/
 *.iml
 .vscode/
 .DS_Store
+
+# Node artifacts
+**/node_modules/
+*.log
+dist/
+.env
